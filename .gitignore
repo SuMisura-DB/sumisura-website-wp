@@ -1,0 +1,74 @@
+# ========================
+# wp-content: dynamic stuff
+# ========================
+
+# Uploads - user-generated content (images, docs, etc.)
+wp-content/uploads/
+
+# Caches, backups, upgrades
+wp-content/cache/
+wp-content/backups/
+wp-content/upgrade/
+
+# If you want to ignore all plugins except your own, uncomment this block:
+# wp-content/plugins/*
+# !wp-content/plugins/your-custom-plugin/
+
+# If you want to ignore all themes except your own, uncomment this block:
+# wp-content/themes/*
+# !wp-content/themes/your-theme-name/
+
+# Node / Composer inside themes & plugins
+wp-content/themes/*/node_modules/
+wp-content/themes/*/vendor/
+wp-content/plugins/*/node_modules/
+wp-content/plugins/*/vendor/
+
+
+# ========================
+# Logs & Debug
+# ========================
+debug.log
+*.log
+
+
+# ========================
+# Environment / Config
+# ========================
+.env
+.env.*
+# You can choose to ignore wp-config.php if you'll create it per environment:
+# wp-config.php
+# wp-config-local.php
+# local-config.php
+
+
+# ========================
+# Dependencies (global)
+# ========================
+vendor/
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+
+
+# ========================
+# IDE / OS junk
+# ========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# VSCode / PhpStorm / other IDE metadata
+.vscode/
+.idea/
+*.iml
+
+# Misc editor files
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+wp-config.php
