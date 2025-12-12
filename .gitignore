@@ -72,3 +72,4 @@ ehthumbs.db
 *.sublime-project
 *.sublime-workspace
 wp-config.php
+.htaccess
